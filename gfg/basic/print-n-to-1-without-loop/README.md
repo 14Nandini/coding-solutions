@@ -25,7 +25,7 @@ Explanation: The numbers from 3 to 1 are printed in decreasing order
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-26T15:41:53.109Z  
+**Submitted:** 2026-12-01T16:35:46.294Z  
 
 ```java
 class Solution {
