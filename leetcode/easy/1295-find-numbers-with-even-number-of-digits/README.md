@@ -8,6 +8,8 @@ Given an array `nums` of integers, return how many of them contain an  **even nu
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -43,9 +45,9 @@ Only 1771 contains an even number of digits.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 99.68%)  
-**Memory:** 43.8 MB (beats 99.03%)  
-**Submitted:** 2026-10-31T04:45:00.132Z  
+**Runtime:** 1 ms (beats 99.91%)  
+**Memory:** 44 MB (beats 71.09%)  
+**Submitted:** 2026-12-02T14:15:00.242Z  
 
 ```java
 class Solution {
