@@ -37,7 +37,7 @@ Their frequencies in arr[] are: [0, 1, 1, 1, 0, 1]
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:12:34.864Z  
+**Submitted:** 2026-12-02T14:12:42.654Z  
 
 ```java
 class Solution {
