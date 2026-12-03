@@ -48,8 +48,8 @@ Digit 3 is inside of 3 nested parentheses in the string.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.3 MB (beats 96.64%)  
-**Submitted:** 2026-11-28T14:26:29.359Z  
+**Memory:** 42.4 MB (beats 66.07%)  
+**Submitted:** 2026-12-03T07:44:53.854Z  
 
 ```java
 class Solution {
