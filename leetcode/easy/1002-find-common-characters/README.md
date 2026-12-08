@@ -8,6 +8,8 @@ Given a string array `words`, return  *an array of all characters that show up i
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -35,9 +37,9 @@ Output: ["c","o"]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 25.26%)  
-**Memory:** 45.9 MB (beats 21.21%)  
-**Submitted:** 2026-10-24T15:52:51.110Z  
+**Runtime:** 9 ms (beats 23.29%)  
+**Memory:** 45.7 MB (beats 22.47%)  
+**Submitted:** 2026-12-08T07:30:10.161Z  
 
 ```java
 class Solution {
