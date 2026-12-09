@@ -64,8 +64,8 @@ The array represents the integer 9999. Incrementing by one gives 9999 + 1 = 1000
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43 MB (beats 30.12%)  
-**Submitted:** 2026-12-09T01:34:58.247Z  
+**Memory:** 42.5 MB (beats 96.94%)  
+**Submitted:** 2026-12-09T01:35:08.375Z  
 
 ```java
 class Solution {
