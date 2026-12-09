@@ -10,38 +10,47 @@ Increment the large integer by one and return  *the resulting array of digits*.
 
  
 
+Original
+Java
  **Example 1:** 
 
-```
-Input: digits = [1,2,3]
-Output: [1,2,4]
-Explanation: The array represents the integer 123.
-Incrementing by one gives 123 + 1 = 124.
-Thus, the result should be [1,2,4].
+ **Input:**  digits = [1,2,3]
 
-```
+ **Output:**  [1,2,4]
+
+ **Explanation:** 
+
+The array represents the integer 123. Incrementing by one gives 123 + 1 = 124. The last digit is less than 9, so only it changes.
 
  **Example 2:** 
 
-```
-Input: digits = [4,3,2,1]
-Output: [4,3,2,2]
-Explanation: The array represents the integer 4321.
-Incrementing by one gives 4321 + 1 = 4322.
-Thus, the result should be [4,3,2,2].
+ **Input:**  digits = [4,3,2,1]
 
-```
+ **Output:**  [4,3,2,2]
+
+ **Explanation:** 
+
+The array represents the integer 4321. Incrementing by one gives 4321 + 1 = 4322. The leading digits are untouched.
 
  **Example 3:** 
 
-```
-Input: digits = [9]
-Output: [1,0]
-Explanation: The array represents the integer 9.
-Incrementing by one gives 9 + 1 = 10.
-Thus, the result should be [1,0].
+ **Input:**  digits = [9,9,9,9]
 
-```
+ **Output:**  [1,0,0,0,0]
+
+ **Explanation:** 
+
+The array represents the integer 9999. Incrementing by one gives 9999 + 1 = 10000. Every 9 becomes 0 and carries one to the left, and the final carry adds a new leading 1, so the result is one digit longer.
+
+ **Example 4:** 
+
+ **Input:**  digits = [9]
+
+ **Output:**  [1,0]
+
+ **Explanation:** 
+
+ **​​​​​​​** The array represents the integer 9. Incrementing by one gives 9 + 1 = 10. This is the smallest case where the result is longer than the input.
 
  
 
@@ -55,8 +64,8 @@ Thus, the result should be [1,0].
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43.2 MB (beats 79.05%)  
-**Submitted:** 2026-09-08T16:15:21.199Z  
+**Memory:** 43 MB (beats 30.12%)  
+**Submitted:** 2026-12-09T01:34:58.247Z  
 
 ```java
 class Solution {
