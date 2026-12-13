@@ -37,8 +37,8 @@ Output: 2
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 46.8 MB (beats 91.40%)  
-**Submitted:** 2026-09-28T06:24:22.959Z  
+**Memory:** 46.9 MB (beats 66.57%)  
+**Submitted:** 2026-12-13T15:45:02.096Z  
 
 ```java
 /**
