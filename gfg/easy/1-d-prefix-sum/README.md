@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an array  **arr[]**, the goal is to compute its  **prefix sum**  array. The prefix sum array,  **prefixSum[]**, should be of the same length as  **arr[]**, where each element  **prefixSum[i]**  represents the  **sum**  of all elements from the start of the array up to index i, **i.e.**, prefixSum[i] = arr[0] + arr[1] +.... + arr[i].
+Given an array **arr[]**, the goal is to compute its **prefix sum** array. The prefix sum array, **prefixSum[]**, should be of the same length as **arr[]**, where each element **prefixSum[i]** represents the **sum** of all elements from the start of the array up to index i, **i.e.**, prefixSum[i] = arr[0] + arr[1] +.... + arr[i].
 
  **Examples:** 
 
@@ -15,9 +15,7 @@ Explanation: For each index i, add all the elements from 0 to i:
 prefixSum[0] = 10, 
 prefixSum[1] = 10 + 20 = 30, 
 prefixSum[2] = 10 + 20 + 10 = 40 and so on.
-```
-
-```
+``` ```
 Input: arr[] = [30, 10, 10, 5, 50]
 Output: [30, 40, 50, 55, 105]
 Explanation: For each index i, add all the elements from 0 to i:
@@ -26,16 +24,12 @@ prefixSum[1] = 30 + 10 = 40,
 prefixSum[2] = 30 + 10 + 10 = 50 and so on.
 ```
 
-**Constraints:
-**1 ≤ arr.size() ≤ 105
-1 ≤ arr[i] ≤ 104
-
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 2.06 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-10T05:55:41.488Z  
+**Submitted:** 2026-12-22T10:24:56.394Z  
 
 ```java
 class Solution {
