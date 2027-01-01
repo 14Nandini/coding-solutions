@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an array  **arr[]**, find the minimum sum of a subarray containing atleast one element in the given array.
+Given an array **arr[]**, find the minimum sum of a subarray containing atleast one element in the given array.
 
  **Examples:** 
 
@@ -12,15 +12,11 @@ Given an array  **arr[]**, find the minimum sum of a subarray containing atleast
 Input: arr[] = [3, -4, 2, -3, -1, 7, -5]
 Output: -6
 Explanation: The subarray [-4, 2, -3, -1] has the minimum sum, which is -6.
-```
-
-```
+``` ```
 Input: arr[] = [4, -6, 3, -2, 5, -8, 2]
 Output: -8
 Explanation: The subarray [-8] has the minimum sum, which is -8.
-```
-
-```
+``` ```
 Input: arr[] = [2, 6, 8, 1, 4]
 Output: 1
 Explanation: The subarray [1] has the minimum sum, which is 1.
@@ -29,9 +25,9 @@ Explanation: The subarray [1] has the minimum sum, which is 1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.2 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-21T14:13:47.059Z  
+**Submitted:** 2027-01-01T13:25:07.745Z  
 
 ```java
 class Solution {
